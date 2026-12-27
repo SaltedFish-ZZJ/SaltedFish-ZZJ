@@ -8,7 +8,7 @@
 
 ```text
 $ whoami
-SaltedFish-ZZJ — builder of AI life tools, ASCII toys and tiny useful things.
+SaltedFish-ZZJ — AI life tools & ASCII toys.
 
 $ cat about.txt
 我做 AI Agent、人生操作系统和终端美学小工具。
@@ -21,24 +21,24 @@ $ cat about.txt
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>A1 · <a href="https://github.com/SaltedFish-ZZJ/mimo-lifeos-by-saltedfish">mimo-lifeos</a></h3>
+      <p><strong>A1 · <a href="https://github.com/SaltedFish-ZZJ/mimo-lifeos-by-saltedfish">mimo-lifeos</a></strong></p>
       <p>AI 人生操作系统 — 基于大语言模型的多 Agent 人生导航系统。</p>
       <p><code>LLM</code> <code>Multi-Agent</code> <code>LifeOS</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>A2 · <a href="https://github.com/SaltedFish-ZZJ/dsh-ascii-sharks">dsh-ascii-sharks</a></h3>
+      <p><strong>A2 · <a href="https://github.com/SaltedFish-ZZJ/dsh-ascii-sharks">dsh-ascii-sharks</a></strong></p>
       <p>把 ASCII 鲨鱼引擎嵌进 Web UI 当动态深海背景，十种体型，带遮罩与限帧。</p>
       <p><code>JavaScript</code> <code>ASCII Art</code> <code>Canvas</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>B1 · <a href="https://github.com/SaltedFish-ZZJ/story-wiki">story-wiki</a></h3>
+      <p><strong>B1 · <a href="https://github.com/SaltedFish-ZZJ/story-wiki">story-wiki</a></strong></p>
       <p>80 万字长篇小说喂进去，自动提取人物关系与设定，生成 Obsidian 知识库。</p>
       <p><code>Python</code> <code>Obsidian</code> <code>Knowledge Graph</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>B2 · <a href="https://github.com/SaltedFish-ZZJ/terminal-tarot">terminal-tarot</a></h3>
+      <p><strong>B2 · <a href="https://github.com/SaltedFish-ZZJ/terminal-tarot">terminal-tarot</a></strong></p>
       <p>一个 vibe coding 做的终端塔罗牌抽卡小玩具。</p>
       <p><code>Python</code> <code>Terminal</code> <code>Toy</code></p>
     </td>
