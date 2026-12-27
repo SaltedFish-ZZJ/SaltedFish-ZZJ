@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="SaltedFish-ZZJ cassette profile banner">
+  <rect width="1200" height="440" fill="#ece7da"/>
+  <!-- deck shadow -->
+  <rect x="52" y="42" width="1104" height="368" rx="18" fill="#241a10"/>
+  <!-- deck body -->
+  <rect x="40" y="30" width="1104" height="368" rx="18" fill="#f7f3e8" stroke="#241a10" stroke-width="5"/>
+  <!-- 70s stripes -->
+  <clipPath id="deckClip"><rect x="40" y="30" width="1104" height="368" rx="18"/></clipPath>
+  <g clip-path="url(#deckClip)">
+    <rect x="40" y="30" width="276" height="26" fill="#d9552c"/>
+    <rect x="316" y="30" width="276" height="26" fill="#e9a13b"/>
+    <rect x="592" y="30" width="276" height="26" fill="#7a8b3d"/>
+    <rect x="868" y="30" width="276" height="26" fill="#3d2412"/>
+  </g>
+  <!-- labels -->
+  <rect x="76" y="82" width="262" height="34" fill="#ff5a1f"/>
+  <text x="94" y="105" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19" letter-spacing="3" fill="#ffffff">SIDE A · PROFILE</text>
+  <text x="1108" y="105" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="18" letter-spacing="2" fill="#6b6455">CHROME CASSETTE / 90 MIN</text>
+
+  <text x="76" y="172" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="58" font-weight="700" fill="#241a10">SaltedFish-ZZJ</text>
+  <text x="78" y="210" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="25" fill="#4c463a">一条咸鱼的复古未来录音带 · AI 人生工具合辑</text>
+  <text x="1028" y="196" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="30" fill="#d9552c">&lt;&gt;&lt;</text>
+
+  <!-- reels -->
+  <g stroke="#241a10" stroke-width="5">
+    <circle cx="168" cy="292" r="52" fill="#f7f3e8"/>
+    <circle cx="1032" cy="292" r="52" fill="#f7f3e8"/>
+  </g>
+  <g fill="#241a10">
+    <path d="M168 292 L150 252 L186 252 Z"/>
+    <path d="M168 292 L208 310 L190 340 Z"/>
+    <path d="M168 292 L128 310 L146 340 Z"/>
+    <path d="M1032 292 L1014 252 L1050 252 Z"/>
+    <path d="M1032 292 L1072 310 L1054 340 Z"/>
+    <path d="M1032 292 L992 310 L1010 340 Z"/>
+  </g>
+  <circle cx="168" cy="292" r="13" fill="#f7f3e8" stroke="#241a10" stroke-width="4"/>
+  <circle cx="1032" cy="292" r="13" fill="#f7f3e8" stroke="#241a10" stroke-width="4"/>
+  <!-- tape -->
+  <g>
+    <rect x="240" y="286" width="720" height="12" fill="#d9552c"/>
+    <rect x="300" y="286" width="60" height="12" fill="#e9a13b"/>
+    <rect x="420" y="286" width="60" height="12" fill="#7a8b3d"/>
+    <rect x="540" y="286" width="60" height="12" fill="#3d2412"/>
+    <rect x="660" y="286" width="60" height="12" fill="#e9a13b"/>
+    <rect x="780" y="286" width="60" height="12" fill="#7a8b3d"/>
+  </g>
+
+  <text x="600" y="362" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="19" letter-spacing="2" fill="#241a10">&gt;&gt; PLAY · LIFE-OS / ASCII-SHARKS / STORY-WIKI / TERMINAL-TAROT</text>
+
+  <!-- pixel fish -->
+  <g fill="#d9552c">
+    <rect x="76" y="372" width="10" height="10"/><rect x="86" y="362" width="10" height="10"/>
+    <rect x="96" y="362" width="10" height="10"/><rect x="106" y="372" width="10" height="10"/>
+    <rect x="86" y="382" width="10" height="10"/><rect x="96" y="382" width="10" height="10"/>
+  </g>
+  <rect x="100" y="368" width="5" height="5" fill="#241a10"/>
+  <text x="1108" y="390" text-anchor="end" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="16" letter-spacing="2" fill="#6b6455">EST. 2023 · REC ●</text>
+</svg>
