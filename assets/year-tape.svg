@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-label="2026 年终磁带 SIDE C">
+  <rect width="1200" height="780" fill="#f7efdb"/>
+  <rect width="1200" height="18" fill="#c63d22"/>
+  <rect y="18" width="1200" height="16" fill="#e06a1f"/>
+  <rect y="34" width="1200" height="16" fill="#e9a13b"/>
+  <rect y="50" width="1200" height="16" fill="#4f7d5a"/>
+  <rect y="66" width="1200" height="10" fill="#6b4423"/>
+  <rect x="48" y="104" width="1104" height="628" fill="none" stroke="#241a10" stroke-width="3"/>
+
+  <text x="92" y="162" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="600" letter-spacing="2" fill="#8a5a2b">SALTED FISH · SIDE C</text>
+  <text x="90" y="228" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="64" font-weight="700" fill="#241a10">2026 年终磁带</text>
+  <text x="92" y="268" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="28" font-weight="600" fill="#4f7d5a">19 个仓库 · 16 个在今年动过</text>
+
+  <g stroke="#241a10" stroke-width="4">
+    <circle cx="880" cy="205" r="62" fill="#f7efdb"/>
+    <circle cx="1060" cy="205" r="62" fill="#f7efdb"/>
+  </g>
+  <line x1="942" y1="205" x2="998" y2="205" stroke="#241a10" stroke-width="4"/>
+  <g fill="#241a10">
+    <circle cx="880" cy="168" r="11"/><circle cx="848" cy="228" r="11"/><circle cx="912" cy="228" r="11"/>
+    <circle cx="1060" cy="168" r="11"/><circle cx="1028" cy="228" r="11"/><circle cx="1092" cy="228" r="11"/>
+  </g>
+  <circle cx="880" cy="205" r="20" fill="#e06a1f"/>
+  <circle cx="1060" cy="205" r="20" fill="#e06a1f"/>
+
+  <g font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <text x="92" y="340" font-size="30" font-weight="700" fill="#e06a1f">05</text>
+    <text x="170" y="340" font-size="32" font-weight="700" fill="#241a10">mimo-lifeos</text>
+    <text x="170" y="372" font-size="24" fill="#8a5a2b">AI 人生操作系统 ★1</text>
+
+    <text x="92" y="420" font-size="30" font-weight="700" fill="#e06a1f">06</text>
+    <text x="170" y="420" font-size="32" font-weight="700" fill="#241a10">terminal-tarot 等 5 个</text>
+    <text x="170" y="452" font-size="24" fill="#8a5a2b">六月连发：塔罗 / 便签 / 日报</text>
+
+    <text x="640" y="340" font-size="30" font-weight="700" fill="#e06a1f">08</text>
+    <text x="718" y="340" font-size="32" font-weight="700" fill="#241a10">music-viz · pc-tutorial</text>
+    <text x="718" y="372" font-size="24" fill="#8a5a2b">网易云时光机 · 长辈电脑教程</text>
+
+    <text x="640" y="420" font-size="30" font-weight="700" fill="#e06a1f">10</text>
+    <text x="718" y="420" font-size="32" font-weight="700" fill="#241a10">story-wiki · obsidian-setup</text>
+    <text x="718" y="452" font-size="24" fill="#8a5a2b">80 万字小说 → Obsidian 知识库</text>
+
+    <text x="92" y="500" font-size="30" font-weight="700" fill="#e06a1f">11</text>
+    <text x="170" y="500" font-size="32" font-weight="700" fill="#241a10">dsh-ascii-sharks · 书屿</text>
+    <text x="170" y="532" font-size="24" fill="#8a5a2b">ASCII 鲨鱼 ★1 · 微信读书书架</text>
+
+    <text x="640" y="500" font-size="30" font-weight="700" fill="#e06a1f">12</text>
+    <text x="718" y="500" font-size="32" font-weight="700" fill="#241a10">SaltedFish-ZZJ</text>
+    <text x="718" y="532" font-size="24" fill="#8a5a2b">复古未来录音带主页上线</text>
+  </g>
+
+  <line x1="92" y1="580" x2="1108" y2="580" stroke="#4f7d5a" stroke-width="3"/>
+  <text x="92" y="632" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="30" font-weight="600" fill="#241a10">今年的隐藏音轨：Obsidian 出现 3 次——</text>
+  <text x="92" y="674" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="30" font-weight="600" fill="#241a10">你总把喜欢的东西，做成能住进去的工具。</text>
+  <text x="92" y="716" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="22" letter-spacing="2" fill="#c63d22">&gt;&lt;&gt; REC ● 2026.12.28</text>
+</svg>

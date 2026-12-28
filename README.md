@@ -55,6 +55,12 @@ $ cat about.txt
 - [**pc-tutorial**](https://github.com/SaltedFish-ZZJ/pc-tutorial) — 在浏览器里模拟 Win10 桌面，引导长辈学电脑
 - [**obsidian-setup**](https://github.com/SaltedFish-ZZJ/obsidian-setup) — 让 Agent 替你一键安装 Obsidian 的 Skill
 
+## SIDE C · 2026 年终磁带
+
+<p align="center">
+  <img src="assets/year-tape.svg" alt="2026 年终磁带 — 19 个仓库，16 个在今年动过" width="100%">
+</p>
+
 ## REC LEVEL · 工具箱
 
 <p>
